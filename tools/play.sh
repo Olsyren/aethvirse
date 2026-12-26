@@ -11,7 +11,7 @@
 # Needs `gh` logged in. The game log goes to player.log next to the game.
 set -euo pipefail
 
-REPO="Kodok-Kejepit/aethvirse"
+REPO="Olsyren/aethvirse"
 ARTIFACT="AETHVIRSE-StandaloneLinux64"
 ROOT="${AETHVIRSE_PLAY_DIR:-$HOME/Unduhan/game/AETHVIRSE/linux}"
 KEEP=2
